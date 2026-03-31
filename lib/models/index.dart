@@ -1,0 +1,9 @@
+export 'trip.dart';
+export 'expense.dart';
+export 'itinerary.dart';
+export 'location.dart';
+export 'budget_type.dart';
+export 'travel_companion.dart';
+export 'itinerary_day.dart';
+export 'hotel_recommendation.dart';
+export 'flight_recommendation.dart';
